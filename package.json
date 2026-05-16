@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "npm --prefix backend run build && npm --prefix frontend run build",
-    "build:backend": "npm --prefix backend run build",
-    "build:frontend": "npm --prefix frontend run build",
+    "build": "node init && npm --prefix backend run build && npm --prefix frontend run build",
+    "build:backend": "node init && npm --prefix backend run build",
+    "build:frontend": "node init && npm --prefix frontend run build",
     "typecheck:frontend": "npm --prefix frontend run typecheck"
   },
   "keywords": [],

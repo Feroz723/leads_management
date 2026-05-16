@@ -5,10 +5,10 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "tsc",
-    "start": "node dist/server.js",
-    "dev": "ts-node-dev src/server.ts",
-    "start:dev": "ts-node-dev src/server.ts"
+    "build": "node init && tsc",
+    "start": "node init && node dist/server.js",
+    "dev": "node init && ts-node-dev src/server.ts",
+    "start:dev": "node init && ts-node-dev src/server.ts"
   },
   "keywords": [],
   "author": "",
